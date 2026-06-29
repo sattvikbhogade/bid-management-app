@@ -1,0 +1,85 @@
+.bid-detail-page {
+  font-family: 'Open Sans', sans-serif;
+}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  background: #1e3a8a;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 7px 16px;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+}
+
+.back-btn:hover {
+  background: #1e40af;
+}
+
+.detail-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.detail-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  overflow: hidden;
+  max-width: 600px;
+}
+
+.detail-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.detail-table tr {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.detail-table tr:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  padding: 10px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+  width: 45%;
+  background: #f9fafb;
+  border-right: 1px solid #e5e7eb;
+}
+
+.detail-value {
+  padding: 10px 16px;
+  font-size: 12px;
+  color: #111827;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.loading-text {
+  padding: 24px;
+  color: #6b7280;
+  font-size: 13px;
+}
